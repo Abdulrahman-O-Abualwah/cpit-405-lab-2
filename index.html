@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 lab 2</title>
+</head>
+<body>
+    <h1>Lab 2: HTML</h1>
+    <p>Course website: <a href="https://cpit405.gitlab.io">https://cpit405.gitlab.io</a></p>
+
+    <!-- Step 1: two paragraphs separated by a horizontal rule -->
+    <p>The web is built on three core technologies: HTML for structure, CSS for presentation, and JavaScript for behavior.</p>
+    <hr>
+    <p>In this lab we practice the basic structure of an HTML document and the most common HTML elements.</p>
+
+    <!-- Clickable image -->
+    <a href="https://www.kau.edu.sa" target="_blank">
+        <img src="https://cpit405.gitlab.io/images/KAU_logo.png" alt="King Abdulaziz University logo" width="150">
+    </a>
+
+    <!-- Step 2: inline formatting -->
+    <p>This sentence contains <strong>important text</strong> shown in bold.</p>
+    <p>This sentence contains <em>emphasized text</em> shown in italics.</p>
+    <p>Einstein's famous equation is E = mc<sup>2</sup>.</p>
+    <p>The chemical formula for water is H<sub>2</sub>O.</p>
+    <p>This sentence has a <span style="color: teal;">span with a custom color</span> inside it.</p>
+
+    <!-- Step 3: heading structure -->
+    <h1>Heading elements</h1>
+    <h2>Summary</h2>
+    <p>HTML has six levels of headings, from &lt;h1&gt; (most important) to &lt;h6&gt; (least important).</p>
+    <h2>Examples</h2>
+    <h3>Example 1</h3>
+    <p>An &lt;h1&gt; is usually used once per page as the main title.</p>
+    <h3>Example 2</h3>
+    <p>&lt;h2&gt; and &lt;h3&gt; split the content into sections and subsections.</p>
+    <h2>See also</h2>
+    <p>Other sectioning elements such as &lt;section&gt;, &lt;article&gt; and &lt;nav&gt;.</p>
+
+    <!-- Step 4: lists -->
+    <h2>Lists</h2>
+    <ol>
+        <li>Learn HTML</li>
+        <li>Learn CSS</li>
+        <li>Learn JavaScript</li>
+    </ol>
+    <ul>
+        <li>Chrome</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+    </ul>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language, used to structure web pages.</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets, used to style web pages.</dd>
+    </dl>
+
+    <!-- Step 5: table -->
+    <h2>Table</h2>
+    <table border="1">
+        <tr>
+            <th>Basics</th>
+            <th>Front-end Frameworks</th>
+            <th>Server-side frameworks</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>React</td>
+            <td>Spring</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Angular</td>
+            <td>Django</td>
+        </tr>
+        <tr>
+            <td>JS</td>
+            <td>Vue</td>
+            <td>Laravel</td>
+        </tr>
+    </table>
+
+    <!-- Step 6: form -->
+    <h2>Form</h2>
+    <form action="#" method="post">
+        <label for="login">Login:</label>
+        <input type="text" id="login" name="login">
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
